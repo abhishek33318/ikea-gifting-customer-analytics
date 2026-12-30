@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# SQL Server & Power BI temp/backup files
+*.bak
+*.log
+*.pbix.backup
+
+# Large data files — uncomment ONLY if you are NOT using Git LFS
+# data/raw/*.csv
+# data/processed/*.xlsx
+# data/processed/*.csv
